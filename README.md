@@ -12,7 +12,7 @@ Atatürk Üniversitesi Bilişim Sistemleri ve Teknolojileri öğrencisiyim. **Mo
 
 | Proje | Ne? | Teknoloji |
 | :--- | :--- | :--- |
-| ✂️ **[Kuaför Randevu](https://github.com/Semihkytz/kuafor-randevu)** | Berberler için white-label randevu ve dijital katalog sistemi: en yakın salonu bulma, çakışma önleyen slot algoritması, realtime usta paneli, yönetim paneli | Flutter Web · Supabase (Auth, Postgres, Storage, Realtime) · Cloudflare Pages |
+| ✂️ **[Kuaför Randevu](https://github.com/Semihkytz/kuafor-randevu)** · [▶ Canlı demo](https://kuafor-an2.pages.dev) | Berberler için white-label randevu ve dijital katalog sistemi: en yakın salonu bulma, çakışma önleyen slot algoritması, realtime usta paneli, yönetim paneli | Flutter Web · Supabase (Auth, Postgres, Storage, Realtime) · Cloudflare Pages |
 | 💪 **[FitRota](https://github.com/Semihkytz/fitrota)** | Antrenman, beslenme (barkod okuma) ve kilo takibi; Google Play'e hazır | Flutter · Dart · Yerel bildirimler |
 | 🧽 **[Köpük Garaj](https://github.com/Semihkytz/kopuk-garaj)** | Birinci şahıs oto yıkama işletmesi simülasyonu: gerçekçi yıkama akışı, fizik tabanlı hortum, ekonomi ve ilerleme sistemi | Unity 6 · URP · C# |
 | 🎮 **[Tarayıcı Oyunları](https://github.com/Semihkytz/tarayici-oyunlari)** · [▶ Oyna](https://semihkytz.github.io/tarayici-oyunlari/) | Çamur Avcısı, Bagaj Ustası, Drift Park: grafik ve sesleri tamamen kodla üretilen, mobil uyumlu HTML5 oyunlar | JavaScript · Canvas · Web Audio · CrazyGames SDK |
