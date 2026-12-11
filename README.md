@@ -2,35 +2,37 @@
 
 ### 💻 Yazılım Geliştirici | Bilişim Sistemleri ve Teknolojisi Öğrencisi
 
-Atatürk Üniversitesi'nde eğitimine devam eden, Kocaeli merkezli bir yazılım öğrencisiyim. Mobil uygulama geliştirme, veritabanı yönetimi ve yapay zeka entegrasyonları üzerine projeler üretiyorum.
+Atatürk Üniversitesi'nde okuyan, Kocaeli merkezli bir yazılım öğrencisiyim. **Mobil uygulama** (Flutter), **web tabanlı iş uygulamaları** (Supabase) ve **oyun geliştirme** (Unity, Godot, HTML5) üzerine uçtan uca ürünler geliştiriyorum: tasarımdan veritabanına, yayına kadar.
 
 ---
 
-### 🚀 Nelerle İlgileniyorum?
+### 🏆 Öne Çıkan Projeler
 
-* 📱 **Mobil Geliştirme:** Flutter ve Dart kullanarak modern mobil çözümler üretiyorum. (**Mathstep** ve **FocusPlay** favori projelerim.)
-* 🧠 **Yapay Zeka:** Google Gemini ve ElevenLabs API'lerini kullanarak akıllı asistanlar ve otomasyonlar geliştiriyorum.
-* 🐍 **Backend & Veri:** Python ve Django ile çalışıyor; MySQL, MongoDB ve Isar gibi veritabanı teknolojilerini kullanıyorum.
-* ✍️ **İçerik Üretimi:** [Codewith.x](https://www.instagram.com/Codewith.x) üzerinden teknoloji ve yazılım dünyasına dair içerikler paylaşıyorum.
+| Proje | Ne? | Teknoloji |
+| :--- | :--- | :--- |
+| ✂️ **[Kuaför Randevu](https://github.com/Semihkytz/kuafor-randevu)** | Berberler için white-label randevu ve dijital katalog sistemi: en yakın salonu bulma, çakışma önleyen slot algoritması, realtime usta paneli, yönetim paneli | Flutter Web · Supabase (Auth, Postgres, Storage, Realtime) · Cloudflare Pages |
+| 💪 **[FitRota](https://github.com/Semihkytz/fitrota)** | Antrenman, beslenme (barkod okuma) ve kilo takibi; Google Play'e hazır | Flutter · Dart · Yerel bildirimler |
+| 🧽 **[Köpük Garaj](https://github.com/Semihkytz/kopuk-garaj)** | Birinci şahıs oto yıkama işletmesi simülasyonu: gerçekçi yıkama akışı, fizik tabanlı hortum, ekonomi ve ilerleme sistemi | Unity 6 · URP · C# |
+| 🎮 **[Tarayıcı Oyunları](https://github.com/Semihkytz/tarayici-oyunlari)** | Çamur Avcısı, Bagaj Ustası, Drift Park: grafik ve sesleri tamamen kodla üretilen, mobil uyumlu HTML5 oyunlar | JavaScript · Canvas · Web Audio · CrazyGames SDK |
+| 🛰️ **[İstasyon Tamircileri](https://github.com/Semihkytz/istasyon-tamircileri)** | 1–4 kişilik co-op uzay istasyonu onarım oyunu, prosedürel ses sistemi | Godot 4 · GDScript · Çok oyunculu (ENet) |
+| 📚 **[CodeBite](https://github.com/Semihkytz/CodeBite)** | Günlük kısa derslerle kodlama öğreten mobil uygulama | Flutter · Dart |
+| 🎙️ **[AI Podcast](https://github.com/Semihkytz/Ai_Podcast)** | Metinleri yapay zekâ ile podcast'e dönüştüren uygulama | Flutter · Gemini · ElevenLabs |
+| 📋 **[Kulüp Üye Kayıt](https://github.com/Semihkytz/kulup-uye-kayit)** | Masaüstü üye kayıt uygulaması (ders projesi) | Python · PySide6 (Qt) |
+
+Diğer: **FocusPlay** (dikkat eksikliği yaşayan çocuklar için oyun tabanlı proje, TÜBİTAK 2209 destekli) · **Mathstep** (adım adım matematik öğrenme uygulaması) · [Dijital Oyun Tasarımı ders projeleri](https://github.com/Semihkytz/dijital-oyun-tasarimi)
 
 ---
 
-### 🛠️ Teknolojik Yetkinlikler
+### 🛠️ Teknolojiler
 
 | Alan | Teknolojiler |
 | :--- | :--- |
-| **Diller** | Dart, Python, C#, SQL, JavaScript |
-| **Frameworks** | Flutter, Django |
-| **Veritabanı** | MySQL, SQLite, MongoDB, Isar, Supabase |
-| **Araçlar** | Git, Firebase, Postman |
-
----
-
-### 🏆 Öne Çıkan Projelerim
-
-* **FocusPlay:** Dikkat eksikliği yaşayan çocuklar için geliştirdiğim, oyun tabanlı bilişim projesi (TÜBİTAK 2209 destekli).
-* **Mathstep:** Matematik öğrenimini adım adım kolaylaştıran bir Flutter uygulaması.
-* **YKS Hazırlık:** Öğrenciler için matematik odaklı bir eğitim platformu projesi.
+| **Diller** | Dart, C#, Python, JavaScript, GDScript, SQL |
+| **Mobil & Web** | Flutter, HTML/CSS/JS, Django |
+| **Backend & Veri** | Supabase (PostgreSQL, Auth, Realtime), MySQL, SQLite, MongoDB, Isar, Firebase |
+| **Oyun** | Unity (URP), Godot 4, Blender |
+| **Yapay Zekâ** | Google Gemini, ElevenLabs |
+| **Araçlar** | Git, Postman, Cloudflare Pages, GitHub Pages |
 
 ---
 
@@ -44,23 +46,8 @@ Atatürk Üniversitesi'nde eğitimine devam eden, Kocaeli merkezli bir yazılım
 ### 📫 Bana Ulaşın
 
 * 🌍 **Web Sitem:** [semihkaytaz.com](https://semihkaytaz.com)
-* 📸 **Instagram:** [@Codewith.x](https://www.instagram.com/Codewith.x)
 * 💼 **LinkedIn:** [linkedin.com/in/semihkaytaz](https://linkedin.com/in/semihkaytaz)
+* 📸 **Instagram:** [@Codewith.x](https://www.instagram.com/Codewith.x) — teknoloji ve yazılım içerikleri
 
 ---
 "Kod yazmak bir tutku, öğrenmek ise bitmeyen bir yolculuk." 🚀
-
-<!--
-**Semihkytz/Semihkytz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
