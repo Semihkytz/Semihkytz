@@ -2,7 +2,9 @@
 
 ### 💻 Yazılım Geliştirici | Bilişim Sistemleri ve Teknolojisi Öğrencisi
 
-Atatürk Üniversitesi'nde okuyan, Kocaeli merkezli bir yazılım öğrencisiyim. **Mobil uygulama** (Flutter), **web tabanlı iş uygulamaları** (Supabase) ve **oyun geliştirme** (Unity, Godot, HTML5) üzerine uçtan uca ürünler geliştiriyorum: tasarımdan veritabanına, yayına kadar.
+Atatürk Üniversitesi Bilişim Sistemleri ve Teknolojileri öğrencisiyim. **Mobil uygulama** (Flutter), **web tabanlı iş uygulamaları** (Supabase) ve **oyun geliştirme** (Unity, Godot, HTML5) üzerine uçtan uca ürünler geliştiriyorum: tasarımdan veritabanına, yayına kadar.
+
+📍 Kocaeli · 💼 Staj ve iş fırsatlarına açığım · 🌍 Uzaktan ve hibrit çalışmaya uygunum
 
 ---
 
