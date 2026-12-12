@@ -19,6 +19,7 @@ Atatürk Üniversitesi Bilişim Sistemleri ve Teknolojileri öğrencisiyim. **Mo
 | 🛰️ **[İstasyon Tamircileri](https://github.com/Semihkytz/istasyon-tamircileri)** | 1–4 kişilik co-op uzay istasyonu onarım oyunu, prosedürel ses sistemi | Godot 4 · GDScript · Çok oyunculu (ENet) |
 | 📚 **[CodeBite](https://github.com/Semihkytz/CodeBite)** | Günlük kısa derslerle kodlama öğreten mobil uygulama | Flutter · Dart |
 | 🎙️ **[AI Podcast](https://github.com/Semihkytz/Ai_Podcast)** | Metinleri yapay zekâ ile podcast'e dönüştüren uygulama | Flutter · Gemini · ElevenLabs |
+| 🗣️ **[Sesli Staj Asistanı](https://github.com/Semihkytz/Yapay-Zeka-Sesli-Asistan-)** · [▶ Dene](https://semihkytz.github.io/Yapay-Zeka-Sesli-Asistan-/) | Atatürk Üniversitesi Uygulamalı Eğitimler Yönergesi'ni sesli olarak yanıtlayan yapay zekâ danışmanı | ElevenLabs Conversational AI · HTML · GitHub Pages |
 | 📋 **[Kulüp Üye Kayıt](https://github.com/Semihkytz/kulup-uye-kayit)** | Masaüstü üye kayıt uygulaması (ders projesi) | Python · PySide6 (Qt) |
 
 Diğer: **FocusPlay** (dikkat eksikliği yaşayan çocuklar için oyun tabanlı proje, TÜBİTAK 2209 destekli) · **Mathstep** (adım adım matematik öğrenme uygulaması) · [Dijital Oyun Tasarımı ders projeleri](https://github.com/Semihkytz/dijital-oyun-tasarimi)
